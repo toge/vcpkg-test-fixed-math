@@ -1,0 +1,7 @@
+build
+save-commands.json
+
+build*.sh
+test.sh
+
+vcpkg_installed
